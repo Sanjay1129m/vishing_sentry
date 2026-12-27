@@ -1,0 +1,315 @@
+{
+  "model_version": "3.0-multisource-whatsapp-validated",
+  "recommended_model": "fp32",
+  "sample_rate": 16000,
+  "win_samples": 16000,
+  "in_channels": 3,
+  "n_bins": 64,
+  "target_frames": 101,
+  "features": [
+    "log_mel_20_8000hz",
+    "log_linear_0_8000hz",
+    "log_mel_delta"
+  ],
+  "alert_threshold": 0.5,
+  "suspicious_threshold": 0.3,
+  "split_strategy": "speaker_and_voice_disjoint",
+  "dataset_files": {
+    "train": 2620,
+    "val": 796,
+    "holdout_whatsapp": 3
+  },
+  "metrics": {
+    "teacher_clean": {
+      "accuracy_pct": 94.84924623115577,
+      "precision": 0.983739837398374,
+      "recall": 0.9120603015075377,
+      "f1": 0.9465449804432855,
+      "roc_auc": 0.9945645311987071,
+      "eer_pct": 4.145728643216078,
+      "eer_threshold": 0.39533209800720215,
+      "fpr_pct": 1.507537688442211,
+      "fnr_pct": 8.793969849246231,
+      "confusion_matrix": [
+        [
+          392,
+          6
+        ],
+        [
+          35,
+          363
+        ]
+      ]
+    },
+    "teacher_codec_shift": {
+      "accuracy_pct": 66.4572864321608,
+      "precision": 1.0,
+      "recall": 0.32914572864321606,
+      "f1": 0.4952741020793951,
+      "roc_auc": 0.9285308451806773,
+      "eer_pct": 16.582914572864325,
+      "eer_threshold": 0.1610163003206253,
+      "fpr_pct": 0.0,
+      "fnr_pct": 67.08542713567839,
+      "confusion_matrix": [
+        [
+          398,
+          0
+        ],
+        [
+          267,
+          131
+        ]
+      ]
+    },
+    "fp32_clean_at_0.5": {
+      "accuracy_pct": 97.11055276381909,
+      "precision": 0.9770992366412213,
+      "recall": 0.964824120603015,
+      "f1": 0.9709228824273072,
+      "roc_auc": 0.9953031489103811,
+      "eer_pct": 2.7638190954773845,
+      "eer_threshold": 0.4819633662700653,
+      "fpr_pct": 2.261306532663317,
+      "fnr_pct": 3.5175879396984926,
+      "confusion_matrix": [
+        [
+          389,
+          9
+        ],
+        [
+          14,
+          384
+        ]
+      ]
+    },
+    "fp32_codec_shift_at_0.5": {
+      "accuracy_pct": 81.15577889447236,
+      "precision": 0.7638297872340426,
+      "recall": 0.9020100502512562,
+      "f1": 0.8271889400921659,
+      "roc_auc": 0.9123506982146916,
+      "eer_pct": 16.95979899497487,
+      "eer_threshold": 0.5794351696968079,
+      "fpr_pct": 27.889447236180903,
+      "fnr_pct": 9.798994974874372,
+      "confusion_matrix": [
+        [
+          287,
+          111
+        ],
+        [
+          39,
+          359
+        ]
+      ]
+    },
+    "int8_clean_at_0.5": {
+      "accuracy_pct": 97.11055276381909,
+      "precision": 0.9820051413881749,
+      "recall": 0.9597989949748744,
+      "f1": 0.9707750952986023,
+      "roc_auc": 0.9954483472639579,
+      "eer_pct": 2.7638190954773845,
+      "eer_threshold": 0.450138658285141,
+      "fpr_pct": 1.7587939698492463,
+      "fnr_pct": 4.0201005025125625,
+      "confusion_matrix": [
+        [
+          391,
+          7
+        ],
+        [
+          16,
+          382
+        ]
+      ]
+    },
+    "int8_codec_shift_at_0.5": {
+      "accuracy_pct": 77.76381909547739,
+      "precision": 0.9742489270386266,
+      "recall": 0.5703517587939698,
+      "f1": 0.7194928684627575,
+      "roc_auc": 0.927564960480796,
+      "eer_pct": 16.080402010050253,
+      "eer_threshold": 0.31841832399368286,
+      "fpr_pct": 1.507537688442211,
+      "fnr_pct": 42.96482412060301,
+      "confusion_matrix": [
+        [
+          392,
+          6
+        ],
+        [
+          171,
+          227
+        ]
+      ]
+    },
+    "fp32_clean_at_calibrated": {
+      "accuracy_pct": 97.11055276381909,
+      "precision": 0.9770992366412213,
+      "recall": 0.964824120603015,
+      "f1": 0.9709228824273072,
+      "roc_auc": 0.9953031489103811,
+      "eer_pct": 2.7638190954773845,
+      "eer_threshold": 0.4819633662700653,
+      "fpr_pct": 2.261306532663317,
+      "fnr_pct": 3.5175879396984926,
+      "confusion_matrix": [
+        [
+          389,
+          9
+        ],
+        [
+          14,
+          384
+        ]
+      ]
+    },
+    "int8_clean_at_calibrated": {
+      "accuracy_pct": 97.11055276381909,
+      "precision": 0.9820051413881749,
+      "recall": 0.9597989949748744,
+      "f1": 0.9707750952986023,
+      "roc_auc": 0.9954483472639579,
+      "eer_pct": 2.7638190954773845,
+      "eer_threshold": 0.450138658285141,
+      "fpr_pct": 1.7587939698492463,
+      "fnr_pct": 4.0201005025125625,
+      "confusion_matrix": [
+        [
+          391,
+          7
+        ],
+        [
+          16,
+          382
+        ]
+      ]
+    },
+    "per_source_clean_fp32": {
+      "edge_tts": {
+        "n": 100,
+        "class": "spoof",
+        "acc_pct": 92.0,
+        "mean_spoof_pct": 64.3
+      },
+      "in_the_wild": {
+        "n": 596,
+        "acc_pct": 98.2,
+        "auc": 0.9979,
+        "eer_pct": 2.01,
+        "cm": [
+          [
+            293,
+            5
+          ],
+          [
+            6,
+            292
+          ]
+        ]
+      },
+      "librispeech": {
+        "n": 100,
+        "class": "bonafide",
+        "acc_pct": 96.0,
+        "mean_spoof_pct": 14.9
+      }
+    },
+    "per_source_codec_fp32": {
+      "edge_tts": {
+        "n": 100,
+        "class": "spoof",
+        "acc_pct": 33.0,
+        "mean_spoof_pct": 41.8
+      },
+      "in_the_wild": {
+        "n": 596,
+        "acc_pct": 83.7,
+        "auc": 0.9491,
+        "eer_pct": 11.74,
+        "cm": [
+          [
+            290,
+            8
+          ],
+          [
+            89,
+            209
+          ]
+        ]
+      },
+      "librispeech": {
+        "n": 100,
+        "class": "bonafide",
+        "acc_pct": 98.0,
+        "mean_spoof_pct": 22.2
+      }
+    },
+    "fp32_latency_ms": 0.246,
+    "int8_latency_ms": 5.04,
+    "max_fp32_int8_prob_diff": 0.18486
+  },
+  "whatsapp_zero_shot": {
+    "WhatsApp Audio 2026-12-11 at 10.29.09 PM.wav": {
+      "mean_pct": 30.7,
+      "peak_pct": 79.5
+    },
+    "WhatsApp Ptt 2026-12-12 at 12.28.03 AM.wav": {
+      "mean_pct": 4.4,
+      "peak_pct": 9.4
+    },
+    "WhatsApp Ptt 2026-12-12 at 12.28.52 AM.wav": {
+      "mean_pct": 5.7,
+      "peak_pct": 11.2
+    }
+  },
+  "whatsapp_finetune": {
+    "best_epoch": 1,
+    "train_wa_files": 8,
+    "train_wa_chunks": 173,
+    "val_wa_files": 3,
+    "before_wa_mean_pct": 12.6,
+    "before_wa_p95_pct": 47.4,
+    "before_wa_false_spike_pct": 4.5,
+    "after_wa_mean_pct": 14.1,
+    "after_wa_p95_pct": 53.0,
+    "after_wa_false_spike_pct": 6.1,
+    "per_clip_after": {
+      "NEW_WA_VAL:WhatsApp Audio 2026-12-22 at 11.15.17 PM.ogg": {
+        "mean_pct": 10.1,
+        "peak_pct": 95.8,
+        "false_spike_pct": 3.3
+      },
+      "NEW_WA_VAL:WhatsApp Audio 2026-12-22 at 11.15.19 PM.ogg": {
+        "mean_pct": 10.9,
+        "peak_pct": 93.5,
+        "false_spike_pct": 3.4
+      },
+      "NEW_WA_VAL:WhatsApp Audio 2026-12-22 at 11.15.21 PM.ogg": {
+        "mean_pct": 15.4,
+        "peak_pct": 90.7,
+        "false_spike_pct": 6.6
+      },
+      "ORIG_WA_HOLD:WhatsApp Audio 2026-12-11 at 10.29.09 PM.wav": {
+        "mean_pct": 35.7,
+        "peak_pct": 93.2,
+        "false_spike_pct": 24.4
+      },
+      "ORIG_WA_HOLD:WhatsApp Ptt 2026-12-12 at 12.28.03 AM.wav": {
+        "mean_pct": 4.4,
+        "peak_pct": 10.1,
+        "false_spike_pct": 0.0
+      },
+      "ORIG_WA_HOLD:WhatsApp Ptt 2026-12-12 at 12.28.52 AM.wav": {
+        "mean_pct": 5.7,
+        "peak_pct": 17.9,
+        "false_spike_pct": 0.0
+      }
+    }
+  },
+  "alert_streak_required": 3,
+  "whatsapp_note": "11 WhatsApp .ogg files converted to 16kHz wav (173 train + 41 unseen val chunks). Replay fine-tuning with WhatsApp Opus audio was tested twice with a frozen-BN safety gate; both runs slightly degraded unseen clean/codec AUC (0.9953->0.9934, 0.9272->0.9124) without improving unseen WhatsApp spikes, so best_student_pre_wa was retained. Kept alert_threshold=0.50 (97.1% overall, 92.0% unseen Edge-TTS) with alert_streak_required=3 (0 false alerts on 5 of 6 unseen WhatsApp clips)."
+}

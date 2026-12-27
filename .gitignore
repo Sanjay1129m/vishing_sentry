@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# Local recordings, datasets, and generated clips
+dataset/
+dataset_ext/
+test_samples/
+*.wav
+*.ogg
+*.db
+
+# Local model weights and exports; keep the versioned model configuration
+models/*
+!models/vishing_sentry_config.json
+
+# Local project material
+*.pptx
